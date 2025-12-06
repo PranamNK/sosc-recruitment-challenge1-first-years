@@ -17,4 +17,33 @@ body {
     font-size: 16px;
     border-radius: 6px;
     cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#info-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+#info-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.color{
+    color: #ff5733;
+    background-color: aqua;
+}
+
+/* Rainbow animation for double-click */
+@keyframes rainbow {
+    0%, 100% { color: #ff5733; }
+    16% { color: #ff9933; }
+    33% { color: #ffff33; }
+    50% { color: #33ff57; }
+    66% { color: #3357ff; }
+    83% { color: #ff33f5; }
 }
