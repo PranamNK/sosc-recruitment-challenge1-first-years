@@ -1,6 +1,6 @@
 document.getElementById("info-btn").addEventListener("click", () => {
     alert("JS effect working!");
-}
+
 
 const button = document.getElementById("info-btn");
 
@@ -37,4 +37,5 @@ button.addEventListener("click", () => {
     setTimeout(flashAndShake, j * (Math.random() * 300 + 100)); 
     // random interval between flashes: 100ms to 400ms
   }
+}
 });
