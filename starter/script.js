@@ -1,6 +1,3 @@
-document.getElementById("info-btn").addEventListener("click", () => {
-    alert("JS effect working!");
-});
 
 
 // When button is clicked → distort effect
