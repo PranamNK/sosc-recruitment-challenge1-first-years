@@ -2,13 +2,10 @@
 const button = document.getElementById("info-btn");
 button.addEventListener("click", () => {
   const originalBg = document.body.style.backgroundColor || "black";
-
-  // Function to do a single flash + shake
-  const flashAndShake = () => {
-    // Flash white
+  
+  const flashAndShake = () => {  
     document.body.style.backgroundColor = "white";
 
-    // Shake
     document.body.style.transition = "transform 0.05s";
     let i = 0;
     const shakeInterval = setInterval(() => {
@@ -21,17 +18,17 @@ button.addEventListener("click", () => {
       }
     }, 50);
 
-    // Reset background quickly
+    
     setTimeout(() => {
       document.body.style.backgroundColor = originalBg;
     }, 100);
   };
 
-  // Randomly flash 2-5 times for a storm effect
-  const flashes = Math.floor(Math.random() * 4) + 2; // 2-5 flashes
+ 
+  const flashes = Math.floor(Math.random() * 4) + 2; 
   for (let j = 0; j < flashes; j++) {
     setTimeout(flashAndShake, j * (Math.random() * 300 + 100)); 
-    // random interval between flashes: 100ms to 400ms
+  
   }
   setTimeout(() => {
   alert("JS effect working!");
