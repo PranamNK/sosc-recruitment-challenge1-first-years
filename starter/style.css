@@ -15,18 +15,18 @@ body {
 /* TEXT STYLE */
 #name {
     font-family: 'Science Gothic', 'Helvetica', 'Arial', sans-serif;
-    font-size: 90px;
+    font-size: 100px;
     font-weight: bold;
     
     text-shadow: 0px 0px 8px #ff3300;
     transition: 0.3s ease;
     /* Gradient text */
-  background: linear-gradient(to right, #FFA500, #FF0000, #FFA500);
+  background: linear-gradient(to right, #ef8117, #bd0f0f, #ef8117);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 
   /* Animation applied to the element */
-  animation: revealZoom 2s ease-out forwards, electricFlicker 3s infinite;
+  animation: revealZoom 4s ease-out forwards, electricFlicker 5s infinite;
 }
 
 @keyframes revealZoom {
