@@ -3,10 +3,13 @@ document.getElementById("info-btn").addEventListener("click", () => {
 });
 
 
-document.querySelector("h1").addEventListener("mouseover", () => {
-    document.querySelector("h1").style.transform = "scale(1.2)";
-});
+// When button is clicked → distort effect
+document.getElementById("info-btn").addEventListener("click", () => {
+    const name = document.getElementById("name");
 
-document.querySelector("h1").addEventListener("mouseout", () => {
-    document.querySelector("h1").style.transform = "scale(1)";
+    name.classList.add("distort");
+
+    setTimeout(() => {
+        name.classList.remove("distort");
+    }, 300);
 });
