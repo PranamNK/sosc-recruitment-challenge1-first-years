@@ -25,16 +25,6 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
-/* DISTORT EFFECT */
-.distort {
-    animation: distort 5s ease;
-}
-
-@keyframes distort {
-    0% { transform: scale(1) skewX(0deg);  }
-    50% { transform: scale(1.1) skewX(10deg); }
-    100% { transform: scale(1) skewX(0deg);}
-}
 
 /* BUTTON STYLE */
 #info-btn {
