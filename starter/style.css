@@ -1,4 +1,6 @@
 
+
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
 /* CENTER CONTENT */
 body {
     background: black;
@@ -12,16 +14,20 @@ body {
 
 /* TEXT STYLE */
 #name {
-    font-size: 70px;
+    font-family: 'Russo One', 'Helvetica', 'Arial', sans-serif;
+    font-size: 90px;
     font-weight: bold;
     color: #ff5e00; /* orange red */
     text-shadow: 0px 0px 20px #ff3300;
     transition: 0.3s ease;
+     background: linear-gradient(to right, orange, red, orange); /* gradient colors */
+  -webkit-background-clip: text; /* clip the gradient to the text */
+  -webkit-text-fill-color: transparent;
 }
 
 /* DISTORT EFFECT */
 .distort {
-    animation: distort 0.3s ease;
+    animation: distort 5s ease;
 }
 
 @keyframes distort {
