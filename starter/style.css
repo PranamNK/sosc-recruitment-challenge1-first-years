@@ -45,6 +45,14 @@ body {
     transform: scale(1);
   }
 }    
+@keyframes electricFlicker {
+  0%, 100% { opacity: 1; }
+  45%      { opacity: 0.9; }
+  47%      { opacity: 0.3; }
+  50%      { opacity: 1; }
+  53%      { opacity: 0.4; }
+  55%      { opacity: 1; }
+}
 
 
 /* BUTTON STYLE */
