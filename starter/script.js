@@ -1,10 +1,6 @@
 
 const button = document.getElementById("info-btn");
-
-document.getElementById("info-btn").addEventListener("click", () =>{
-    alert("JS effect working!");
-
-
+button.addEventListener("click", () => {
   const originalBg = document.body.style.backgroundColor || "black";
 
   // Function to do a single flash + shake
