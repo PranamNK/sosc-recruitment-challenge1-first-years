@@ -1,7 +1,6 @@
 document.getElementById("info-btn").addEventListener("click", () => {
     alert("JS effect working!");
-});
-
+}
 
 const button = document.getElementById("info-btn");
 
