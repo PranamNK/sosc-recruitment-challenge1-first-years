@@ -23,6 +23,8 @@ body {
      background: linear-gradient(to right, tango, monza, tango); /* gradient colors */
   -webkit-background-clip: text; /* clip the gradient to the text */
   -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px transparent;
+
 }
 
 
