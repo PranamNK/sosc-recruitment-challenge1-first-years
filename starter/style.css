@@ -1,6 +1,6 @@
 
 
-@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@400;700&display=swap');
 /* CENTER CONTENT */
 body {
     background: black;
@@ -14,7 +14,7 @@ body {
 
 /* TEXT STYLE */
 #name {
-    font-family: 'Russo One', 'Helvetica', 'Arial', sans-serif;
+    font-family: 'Science Gothic', 'Helvetica', 'Arial', sans-serif;
     font-size: 90px;
     font-weight: bold;
     color: #ff5e00; /* orange red */
