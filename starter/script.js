@@ -33,5 +33,8 @@ button.addEventListener("click", () => {
     setTimeout(flashAndShake, j * (Math.random() * 300 + 100)); 
     // random interval between flashes: 100ms to 400ms
   }
+  setTimeout(() => {
+  alert("JS effect working!");
+}, 1000);
 
 });
