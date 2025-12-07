@@ -1,20 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap');
+
+:root {
+  --cyan: #00f0ff;
+  --violet: #7a6cff;
+  --bg: #050711;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-    background: #fff;
-    font-family: sans-serif;
-    text-align: center;
-    margin: 0;
-    padding-top: 120px;
+  height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #0b1c3d, #050711 70%);
+  font-family: 'Orbitron', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
 }
 
 #name {
-    font-size: 48px;
-    font-weight: bold;
+  font-size: clamp(50px, 9vw, 110px);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  padding: 28px 48px;
+  border-radius: 18px;
+  color: var(--cyan);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, text-shadow 0.35s ease;
+  text-shadow: 0 0 16px rgba(0,240,255,0.25), 0 0 42px rgba(122,108,255,0.15);
+  box-shadow: 0 0 40px rgba(0,240,255,0.15), inset 0 0 30px rgba(122,108,255,0.1);
+  position: relative;
 }
 
-#info-btn {
-    margin-top: 20px;
-    padding: 10px 24px;
-    font-size: 16px;
-    border-radius: 6px;
-    cursor: pointer;
+#name::after {
+  content: "";
+  position: absolute;
+  inset: -25px;
+  border-radius: 28px;
+  background: radial-gradient(circle at 20% 20%, var(--cyan), transparent 50%),
+              radial-gradient(circle at 80% 80%, var(--violet), transparent 55%);
+  opacity: 0.2;
+  filter: blur(45px);
+  transition: 0.5s;
+  z-index: -1;
 }
+
+#name.prox-active {
+  transform: scale(1.12);
+  text-shadow: 0 0 18px var(--cyan), 0 0 36px var(--violet);
+  box-shadow: 0 0 30px var(--cyan), inset 0 0 20px rgba(0,240,255,0.1);
+}
+
+#name.prox-active::after {
+  opacity: 0.4;
+  filter: blur(50px);
+}
+
+/* Button Styling */
+#info-btn {
+  margin-top: 105px;
+  padding: 14px 32px;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(0,240,255,0.1);
+  color: #00f0ff;
+  border: 1px solid rgba(0,240,255,0.3);
+  box-shadow: 0 0 15px rgba(0,240,255,0.25);
+  transition: all 0.3s ease;
+}
+
+#info-btn:hover {
+  box-shadow: 0 0 35px rgba(0,240,255,0.5);
+  transform: translateY(-2px);
+  background: rgba(0,240,255,0.2);
+}
+
+#info-btn:active {
+  background: rgba(0,180,255,0.5);
+  box-shadow: 0 0 25px rgba(0,180,255,0.6);
+  transform: translateY(0);
+}
+
+
