@@ -35,6 +35,6 @@ button.addEventListener("click", () => {
   }
   setTimeout(() => {
   alert("JS effect working!");
-}, 3000);
+}, 5000);
 
 });
