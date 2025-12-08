@@ -1,11 +1,11 @@
-/* Reset */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Page Background */
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: linear-gradient(135deg, #0a0f33, #2f375b);
@@ -17,7 +17,7 @@ body {
     align-items: center;
 }
 
-/* Name Text */
+
 #name {
     font-size: 60px;
     letter-spacing: 3px;
@@ -26,13 +26,13 @@ body {
     transition: 0.4s ease;
 }
 
-/* Hover Effect */
+
 #name:hover {
     color: #00e1ff;
     transform: scale(1.05);
 }
 
-/* Button */
+
 #info-btn {
     padding: 12px 30px;
     font-size: 18px;
