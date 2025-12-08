@@ -18,3 +18,34 @@ body {
     border-radius: 6px;
     cursor: pointer;
 }
+
+/* Later rules override earlier ones */
+body {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+#name {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    animation: name-pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes name-pulse {
+    0% {
+        transform: translateY(0);
+        letter-spacing: 4px;
+    }
+    100% {
+        transform: translateY(-4px);
+        letter-spacing: 8px;
+    }
+}
+
+#info-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: none;
+}
