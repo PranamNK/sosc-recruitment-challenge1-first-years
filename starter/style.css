@@ -40,7 +40,7 @@ body {
 #info-btn {
     margin-top: 20px;
     padding: 12px 28px;
-    background: #ffffffcc;   /* soft white glass */
+    background: #ffffffcc;
     color: #3b3b3b;
     border: none;
     border-radius: 10px;
@@ -50,7 +50,11 @@ body {
     backdrop-filter: blur(8px);
     box-shadow: 0 4px 15px rgba(0,0,0,0.15);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    width: auto;           
+    display: inline-block; 
 }
+
 
 
 #info-btn:hover {
