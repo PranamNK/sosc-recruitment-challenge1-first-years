@@ -1,14 +1,16 @@
 body {
-    background: #fff;
+    background: #41A75A;
     font-family: sans-serif;
     text-align: center;
     margin: 0;
     padding-top: 120px;
 }
-
 #name {
     font-size: 48px;
     font-weight: bold;
+    color: #000000;  /* black */
+    opacity: 0;
+    animation: fade 1.5s ease forwards;
 }
 
 #info-btn {
@@ -17,4 +19,13 @@ body {
     font-size: 16px;
     border-radius: 6px;
     cursor: pointer;
+    background: #dff3d8;  
+    border: 1px solid #b7d9b1;
+    color: #2d4b2d;  
+ }
+
+
+@keyframes fade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
 }
