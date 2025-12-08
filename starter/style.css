@@ -3,7 +3,7 @@
    --------------------------- */
 
 body {
-    background: linear-gradient(120deg, #ff9a9e, #fad0c4, #fad0c4);
+    background: radial-gradient(circle at top, #CCD4FF, #A8B4FF 60%, #8E9CFF);
     text-align: center;
     margin: 0;
     padding-top: 120px;
