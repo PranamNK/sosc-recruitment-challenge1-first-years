@@ -37,15 +37,20 @@ body {
 }
 
 #info-btn {
-    background: #ffffff;
-    color: #000080;
-    border: none;
+    margin-top: 20px;
     padding: 12px 28px;
+    background: #ffffffcc;   /* soft white glass */
+    color: #3b3b3b;
+    border: none;
     border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 0 12px rgba(168, 180, 255, 0.7);
-    transition: 0.3s;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
 
 #info-btn:hover {
     box-shadow: 0 0 18px rgba(168, 180, 255, 1);
