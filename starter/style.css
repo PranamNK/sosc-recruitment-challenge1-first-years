@@ -26,9 +26,10 @@ body {
     letter-spacing: 2px;
 
     /* gradient text - clip to text and make color transparent */
-    background: linear-gradient(90deg, #74f6ff, #c9a5ff, #ffbfa6);
-    -webkit-background-clip: text;
-    background-clip: text;
+    background: linear-gradient(90deg, #89c2ff, #b8baff, #d1c6ff);
+-webkit-background-clip: text;
+color: transparent;
+
     color: transparent;
 
     animation: floatName 4s ease-in-out infinite;
