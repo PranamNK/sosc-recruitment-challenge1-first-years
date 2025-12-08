@@ -1,3 +1,3 @@
-document.getElementById("info-bnt").addEventListener("click", () => {
-    alert("JS effect working!");
+document.getElementById("info-btn").addEventListener("click", () => {
+    alert("I want to join SOSC genuinely!");
 });
