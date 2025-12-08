@@ -9,6 +9,12 @@ body {
 #name {
     font-size: 48px;
     font-weight: bold;
+    height: 100px;
+    width: full;
+    background-color: aqua;
+    color: black;
+    border-color: rgb(255, 219, 16);
+    border-radius: 30px;
 }
 
 #info-btn {
@@ -17,4 +23,5 @@ body {
     font-size: 16px;
     border-radius: 6px;
     cursor: pointer;
+    background-color: rgb(184, 16, 80);
 }
