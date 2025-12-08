@@ -1,20 +1,59 @@
+/* ---------------------------
+   VAISHNAVI – Custom Unique Styling
+   --------------------------- */
+
 body {
-    background: #fff;
-    font-family: sans-serif;
+    background: linear-gradient(180deg, #12141c, #1a2333);
+    font-family: "Poppins", sans-serif;
     text-align: center;
     margin: 0;
     padding-top: 120px;
+    color: #eef3ff;
 }
 
+/* NAME ANIMATION */
 #name {
-    font-size: 48px;
-    font-weight: bold;
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #74f6ff, #c9a5ff, #ffbfa6);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: floatName 4s ease-in-out infinite;
+    transition: transform 0.3s ease;
 }
 
+/* FLOATING EFFECT */
+@keyframes floatName {
+    0%   { transform: translateY(0); }
+    25%  { transform: translateY(-10px); }
+    50%  { transform: translateY(0); }
+    75%  { transform: translateY(6px); }
+    100% { transform: translateY(0); }
+}
+
+/* BUTTON STYLING */
 #info-btn {
-    margin-top: 20px;
-    padding: 10px 24px;
+    margin-top: 24px;
+    padding: 10px 26px;
     font-size: 16px;
-    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: #f2f6ff;
     cursor: pointer;
+    backdrop-filter: blur(5px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* BUTTON HOVER */
+#info-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* JS TOGGLE CLASS */
+#name.alt {
+    transform: scale(1.08) rotate(-4deg);
+    text-shadow: 0 6px 14px rgba(0,0,0,0.5);
 }
