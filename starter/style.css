@@ -25,9 +25,9 @@ body {
     font-weight: 900;
     letter-spacing: 2px;
 
-    /* gradient text - clip to text and make color transparent */
-   
-    color: transparent;
+    background: none;
+color: #4B0082; /* Indigo */
+
 
     animation: floatName 4s ease-in-out infinite;
     transition: transform 0.3s ease;
