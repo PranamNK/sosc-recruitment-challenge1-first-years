@@ -1,5 +1,7 @@
 body {
-    background: #fff;
+    background: linear-gradient(135deg,#0a0f24,#1a2b5a,#4361ee);
+    height: 100vh;
+    display:flex;
     font-family: sans-serif;
     text-align: center;
     margin: 0;
@@ -7,8 +9,26 @@ body {
 }
 
 #name {
-    font-size: 48px;
+    font-size: 64px;
     font-weight: bold;
+    color:#ffffff;
+    letter-spacing: 3px;
+    animation: glow 2.5s ease-in-out infinite alternate,
+               float 4s ease-in-out infinite;
+}
+@keyframes glow {
+    from {
+        text-shadow:
+            0 0 15px #4cc9f0,
+            0 0 25px #4361ee,
+            0 0 50px #4cc9f0;
+    }
+    to {
+        text-shadow:
+            0 0 15px #7209b7,
+            0 0 35px #f72585,
+            0 0 70px #b5179e;
+    }
 }
 
 #info-btn {
