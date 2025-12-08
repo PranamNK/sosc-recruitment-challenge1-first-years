@@ -1,5 +1,5 @@
 /* ---------------------------
-   VAISHNAVI – Custom Unique Styling
+   VAISHNAVI – Custom Unique Styling (fixed)
    --------------------------- */
 
 body {
@@ -7,12 +7,15 @@ body {
     font-family: 'Poppins', serif;
     text-align: center;
     margin: 0;
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    flex-direction:column;
-    align-content:center;
-    padding-top: 120px;
+    height: 100vh;
+
+    /* center content perfectly */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical centering */
+    align-items: center;       /* horizontal centering */
+
+    padding-top: 0;            /* remove the extra top padding for true center */
     color: #eef3ff;
 }
 
@@ -21,11 +24,17 @@ body {
     font-size: 90px;
     font-weight: 900;
     letter-spacing: 2px;
+
+    /* gradient text - clip to text and make color transparent */
     background: linear-gradient(90deg, #74f6ff, #c9a5ff, #ffbfa6);
     -webkit-background-clip: text;
-    color: Indigo;
+    background-clip: text;
+    color: transparent;
+
     animation: floatName 4s ease-in-out infinite;
     transition: transform 0.3s ease;
+    margin: 0;                 /* remove default margins */
+    padding: 0;
 }
 
 /* FLOATING EFFECT */
@@ -37,6 +46,7 @@ body {
     100% { transform: translateY(0); }
 }
 
+/* BUTTON - fixed to auto width and centered under name */
 #info-btn {
     margin-top: 20px;
     padding: 12px 28px;
@@ -51,12 +61,13 @@ body {
     box-shadow: 0 4px 15px rgba(0,0,0,0.15);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 
-    width: 35;           
-    display: inline-block; 
+    /* FIX: force natural size and prevent parent from stretching it */
+    width: auto !important;
+    max-width: none !important;
+    display: inline-block !important;
 }
 
-
-
+/* hover */
 #info-btn:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.25);
@@ -67,3 +78,4 @@ body {
     transform: scale(1.08) rotate(-4deg);
     text-shadow: 0 6px 14px rgba(0,0,0,0.5);
 }
+
