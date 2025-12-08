@@ -18,3 +18,46 @@ body {
     border-radius: 6px;
     cursor: pointer;
 }
+
+#name {
+    color: #333;
+    transition: transform .4s ease, letter-spacing .4s ease, color .4s ease;
+}
+
+#name:hover {
+    transform: scale(1.08);
+    letter-spacing: 4px;
+}
+
+#info-btn {
+    background: #4b7bec;
+    color: #fff;
+    border: none;
+    transition: .3s;
+}
+
+#info-btn:hover {
+    background: #3867d6;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,.2);
+}
+
+@keyframes floaty {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-8px);}
+    100% {transform: translateY(0);}
+}
+
+.float {
+    animation: floaty 3s infinite ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+body {
+    animation: fadeIn 1s ease-in-out;
+}
+
