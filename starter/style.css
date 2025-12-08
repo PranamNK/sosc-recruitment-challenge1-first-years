@@ -18,7 +18,7 @@ body {
     letter-spacing: 2px;
     background: linear-gradient(90deg, #74f6ff, #c9a5ff, #ffbfa6);
     -webkit-background-clip: text;
-    color: transparent;
+    color: Purple;
     animation: floatName 4s ease-in-out infinite;
     transition: transform 0.3s ease;
 }
