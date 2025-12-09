@@ -4,11 +4,22 @@ body {
     text-align: center;
     margin: 0;
     padding-top: 120px;
+    animation: fadeIn 5s ease;
 }
 
 #name {
     font-size: 48px;
     font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(90deg, #0c421d, #658f43);
+    color: white;
+    cursor: grab;
+    border-radius: 25px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+#name:hover {
+    transform: scale(1.2);
 }
 
 #info-btn {
@@ -17,4 +28,17 @@ body {
     font-size: 16px;
     border-radius: 6px;
     cursor: pointer;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
 }
+
+#info-btn:hover {
+    background: #24761f;
+    transform: scale(1.2);
+    font-family: ;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
