@@ -1,0 +1,153 @@
+import os
+def load_notes():
+    if os.path.exists("notes.json"):
+        with open("notes.json", "r") as f:
+            return json.load(f)
+    else:
+        return []
+
+
+def save_notes(notes):
+    with open("notes.json", "w") as f:
+        json.dump(notes, f, indent=4)
+def create_note(notes):
+    title = input("Enter title: ")
+    content = input("Enter content: ")
+    tags = input("Enter tags (comma separated): ").split(",")
+
+    clean_tags = []
+    for t in tags:
+        t = t.strip()
+        if t != "":
+            clean_tags.append(t)
+
+    note = {
+        "id": len(notes) + 1,
+        "title": title,
+        "content": content,
+        "tags": clean_tags
+    }
+
+    notes.append(note)
+    save_notes(notes)
+    print("Note added!\n")
+
+
+def view_notes(notes):
+    if len(notes) == 0:
+        print("No notes found.\n")
+    else:
+        for n in notes:
+            print("----------------")
+            print("ID:", n["id"])
+            print("Title:", n["title"])
+            print("Tags:", ", ".join(n["tags"]))
+            print("Content:", n["content"])
+        print("----------------\n")
+
+
+def search_notes(notes):
+    word = input("Search keyword or tag: ").lower()
+    found = False
+
+    for n in notes:
+        tag_list = [t.lower() for t in n["tags"]]
+
+        if word in n["title"].lower() or word in n["content"].lower() or word in tag_list:
+            found = True
+            print("----------------")
+            print("ID:", n["id"])
+            print("Title:", n["title"])
+            print("Tags:", ", ".join(n["tags"]))
+            print("Content:", n["content"])
+
+    if not found:
+        print("No matching notes.\n")
+    else:
+        print("----------------\n")
+
+
+def edit_note(notes):
+    nid = int(input("Enter ID to edit: "))
+
+    for n in notes:
+        if n["id"] == nid:
+            new_title = input("New title (leave empty to keep same): ")
+            new_content = input("New content (leave empty to keep same): ")
+            new_tags = input("New tags (comma separated, leave empty to keep same): ")
+
+            if new_title != "":
+                n["title"] = new_title
+            if new_content != "":
+                n["content"] = new_content
+            if new_tags != "":
+                n["tags"] = [t.strip() for t in new_tags.split(",")]
+
+            save_notes(notes)
+            print("Note updated!\n")
+            return
+
+
+def delete_note(notes):
+    nid = int(input("Enter ID to delete: "))
+    new_list = []
+
+    for n in notes:
+        if n["id"] != nid:
+            new_list.append(n)
+
+    notes[:] = new_list  # update original list
+
+  
+    for i in range(len(notes)):
+        notes[i]["id"] = i + 1
+
+    save_notes(notes)
+    print("Note deleted!\n")
+
+def export_note(notes):
+    nid = int(input("Enter ID to export: "))
+
+    for n in notes:
+        if n["id"] == nid:
+            filename = f"note_{nid}.txt"
+            with open(filename, "w") as f:
+                f.write("Title: " + n["title"] + "\n")
+                f.write("Tags: " + ", ".join(n["tags"]) + "\n")
+                f.write("Content:\n" + n["content"])
+            print("Exported as", filename, "\n")
+            return
+
+def show_menu():
+    print("==== NOTES APP ====")
+    print("1. Create Note")
+    print("2. View Notes")
+    print("3. Search Notes")
+    print("4. Edit Note")
+    print("5. Delete Note")
+    print("6. Export Note")
+    print("7. Exit")
+
+def main():
+    notes = load_notes()
+
+    while True:
+        show_menu()
+        choice = input("Enter choice: ")
+
+        if choice == "1":
+            create_note(notes)
+        elif choice == "2":
+            view_notes(notes)
+        elif choice == "3":
+            search_notes(notes)
+        elif choice == "4":
+            edit_note(notes)
+        elif choice == "5":
+            delete_note(notes)
+        elif choice == "6":
+            export_note(notes)
+        elif choice == "7":
+            print("Goodbye!")
+            break
+main()
